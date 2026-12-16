@@ -1,0 +1,602 @@
+
+/* Адаптация для стандартных ноутбуков и ПК (от 1024px) */
+@media (min-width: 1024px) {
+    .site-frame {
+        width: 200%;
+        max-width: 1280px;
+    }
+
+    /* Шапка */
+    .header {
+        height: 76px;
+        padding: 0 5%;
+    }
+
+    .logo img {
+        width: 175px;
+    }
+
+    .menu {
+        gap: 44px;
+    }
+
+    .menu a,
+    .login {
+        font-size: 15px;
+    }
+
+    .menu a.active {
+        padding: 8px 24px;
+    }
+
+    /* Первый экран */
+    .hero {
+        height: 700px;
+        border-radius: 0 0 44px 44px;
+    }
+
+    .hero-art {
+        width: 58%;
+        height: 90%;
+    }
+
+    .hero-content {
+        top: 150px;
+        right: 5%;
+        width: 45%;
+        max-width: 520px;
+    }
+
+    .hero h1 {
+        margin-bottom: 22px;
+        font-size: 42px;
+        line-height: 1.15;
+    }
+
+    .hero-content > p {
+        max-width: 500px;
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .hero-buttons {
+        gap: 18px;
+        margin-top: 28px;
+    }
+
+    .button {
+        padding: 12px 26px;
+        font-size: 14px;
+    }
+
+    .hero-stats {
+        gap: 38px;
+        margin-top: 46px;
+    }
+
+    .hero-stats strong {
+        font-size: 18px;
+        gap: 6px;
+    }
+
+    .star-icon {
+        width: 15px;
+        height: 15px;
+    }
+
+    .hero-stats p {
+        font-size: 12px;
+    }
+
+    .scroll-down {
+        bottom: -34px;
+        width: 70px;
+        height: 70px;
+    }
+
+    .scroll-down img {
+        width: 22px;
+    }
+
+    .hero-splash {
+        width: 155px;
+        bottom: -24px;
+    }
+
+    /* О нас */
+    .about {
+        min-height: 640px;
+        padding: 100px 6% 60px;
+    }
+
+    .about-gallery {
+        height: 490px;
+    }
+
+    .about-image {
+        width: 240px;
+        height: 240px;
+    }
+
+    .about-two {
+        top: 120px;
+        left: 225px;
+    }
+
+    .about-three {
+        top: 255px;
+    }
+
+    .about-copy {
+        max-width: 500px;
+        transform: translateY(-20px);
+    }
+
+    .about-copy h2 {
+        margin-bottom: 22px;
+        font-size: 34px;
+    }
+
+    .about-copy p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .about-splash {
+        width: 310px;
+    }
+
+    /* Каталог товаров */
+    .products-section {
+        min-height: auto;
+        padding: 75px 5% 90px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .heading-line {
+        margin: 22px 0 20px;
+    }
+
+    .categories {
+        max-width: 720px;
+        margin: 0 auto 38px;
+    }
+
+    .categories a {
+        font-size: 17px;
+        padding: 0 12px 10px;
+    }
+
+    .product-grid {
+        gap: 28px;
+    }
+
+    .product-card {
+        min-height: 460px;
+        padding: 14px 14px 18px;
+        border-radius: 20px;
+    }
+
+    .product-rating {
+        top: 26px;
+        right: 26px;
+        font-size: 13px;
+    }
+
+    .product-rating img {
+        width: 13px;
+        height: 13px;
+    }
+
+    .product-favorite {
+        right: 24px;
+        bottom: 135px;
+        font-size: 26px;
+    }
+
+    .product-card h3 {
+        margin: 14px 10px 6px;
+        font-size: 26px;
+    }
+
+    .product-description {
+        min-height: 42px;
+        margin: 0 10px 12px;
+        font-size: 14px;
+        line-height: 1.45;
+    }
+
+    .product-bottom {
+        margin: auto 10px 0;
+    }
+
+    .product-bottom strong {
+        font-size: 17px;
+    }
+
+    .product-bottom a {
+        padding: 9px 18px;
+        font-size: 13px;
+        border-radius: 6px;
+    }
+
+    .view-more {
+        margin-top: 48px;
+        padding: 13px 28px;
+        font-size: 15px;
+    }
+
+    /* Отзывы */
+    .reviews {
+        min-height: auto;
+        padding: 55px 5% 65px;
+    }
+
+    .review-heading h2 {
+        font-size: 42px;
+    }
+
+    .review-heading p {
+        font-size: 18px;
+    }
+
+    .review-splash {
+        width: 145px;
+        left: 3%;
+    }
+
+    .review-grid {
+        gap: 24px;
+        margin-top: 45px;
+    }
+
+    .review-card {
+        min-height: 250px;
+        padding: 26px 22px;
+    }
+
+    .review-person > img {
+        width: 68px;
+        height: 68px;
+    }
+
+    .review-person h3 {
+        margin-top: 12px;
+        font-size: 20px;
+    }
+
+    .review-person .stars {
+        top: 40px;
+        left: 80px;
+        gap: 3px;
+    }
+
+    .review-person .stars img {
+        width: 12px;
+        height: 12px;
+    }
+
+    .review-card > p {
+        margin-top: 20px;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    /* Подвал */
+    .footer {
+        padding: 100px 6% 28px;
+    }
+
+    .footer-content {
+        gap: 48px;
+    }
+
+    .footer-brand .logo img {
+        width: 175px;
+    }
+
+    .footer-brand > p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .footer-brand h3 {
+        margin: 22px 0 10px;
+        font-size: 15px;
+    }
+
+    .social-links {
+        gap: 10px;
+    }
+
+    .social-links a,
+    .social-links img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .footer-column {
+        gap: 12px;
+    }
+
+    .footer-column h3 {
+        font-size: 14px;
+    }
+
+    .footer-column a {
+        font-size: 13px;
+    }
+
+    .footer-bottom {
+        margin-top: 42px;
+        font-size: 12px;
+    }
+}
+
+/* Для широких мониторов (FullHD 1440px и выше) */
+@media (min-width: 1440px) {
+    .site-frame {
+        max-width: 1400px;
+    }
+
+    .hero {
+        height: 760px;
+    }
+
+    .hero-content {
+        top: 175px;
+        max-width: 560px;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+}
+
+
+/* =========================================================
+   2. АДАПТАЦИЯ ПОД ПЛАНШЕТЫ (от 601px до 900px)
+   ========================================================= */
+@media (max-width: 900px) {
+    .site-frame {
+        width: 100%;
+    }
+
+    .menu {
+        gap: 18px;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 520px;
+        padding: 90px 5% 60px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .hero-art {
+        width: 55%;
+        height: 80%;
+        opacity: 0.85;
+    }
+
+    .hero-content {
+        position: relative;
+        top: auto;
+        right: auto;
+        width: 55%;
+        margin-left: auto;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        padding: 60px 5%;
+        min-height: auto;
+    }
+
+    .about-gallery {
+        width: 370px;
+        height: 360px;
+        margin: 0 auto;
+    }
+
+    .about-copy {
+        max-width: 520px;
+        margin: 20px auto 0;
+        transform: none;
+    }
+
+    .products-section,
+    .dessert-section {
+        min-height: auto;
+        padding: 45px 4% 60px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reviews {
+        min-height: auto;
+    }
+
+    .review-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+}
+
+/* =========================================================
+   3. АДАПТАЦИЯ ПОД ТЕЛЕФОНЫ (до 600px)
+   ========================================================= */
+@media (max-width: 600px) {
+    .header {
+        position: relative;
+        height: auto;
+        padding: 12px 4%;
+        flex-wrap: wrap;
+        gap: 12px;
+        background: #5b3024;
+    }
+
+    .logo img {
+        width: 120px;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 14px;
+    }
+
+    .menu a.active {
+        padding: 4px 12px;
+    }
+
+    .hero {
+        padding: 35px 5% 55px;
+        border-radius: 0 0 24px 24px;
+        text-align: center;
+    }
+
+    .hero-art {
+        position: relative;
+        width: 85%;
+        height: 230px;
+        margin: 0 auto 20px;
+        opacity: 1;
+    }
+
+    .hero-art img {
+        object-position: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .hero-content > p {
+        margin: 0 auto;
+        font-size: 12px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-stats {
+        justify-content: center;
+        gap: 18px;
+        margin-top: 25px;
+    }
+
+    .hero-splash {
+        width: 80px;
+        bottom: -10px;
+    }
+
+    .about-gallery {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .about-image {
+        position: static;
+        width: 46%;
+        max-width: 160px;
+        height: auto;
+    }
+
+    .about-copy h2 {
+        font-size: 22px;
+    }
+
+    .about-copy p {
+        font-size: 12px;
+    }
+
+    .about-splash {
+        width: 150px;
+        opacity: 0.4;
+    }
+
+    .categories {
+        flex-wrap: wrap;
+        gap: 10px 14px;
+        justify-content: center;
+    }
+
+    .categories a {
+        font-size: 13px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card {
+        min-height: auto;
+    }
+
+    .product-favorite {
+        bottom: auto;
+        top: 18px;
+        left: 18px;
+        right: auto;
+    }
+
+    .review-heading h2 {
+        font-size: 24px;
+    }
+
+    .review-splash {
+        width: 65px;
+        opacity: 0.5;
+    }
+
+    .review-grid {
+        grid-template-columns: 1fr;
+        margin-top: 25px;
+    }
+
+    .review-card {
+        min-height: auto;
+    }
+
+    .footer {
+        padding: 30px 5% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footer-column {
+        padding-top: 5px;
+    }
+}

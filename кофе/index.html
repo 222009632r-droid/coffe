@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latte Lane Coffee Shop</title>
+
+     <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <div class="site-frame">
+
+        <!-- Header -->
+        <header class="header" id="home">
+            <a class="logo" href="#home">
+                <img src="assets/logo.png" alt="Latte Lane">
+            </a>
+
+            <nav class="menu">
+                <a class="active" href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#coffee">Menu</a>
+                <a href="#coffee">Buy Now</a>
+            </nav>
+
+            <a class="login" href="#footer">Login</a>
+        </header>
+
+        <!-- Hero section -->
+        <section class="hero">
+            <div class="hero-art">
+                <img src="assets/hero-coffee.png" alt="Coffee cup with milk splash">
+            </div>
+
+            <div class="hero-content">
+                <h1>Brewed to Perfection,<br>Sipped with Passion.</h1>
+                <p>
+                    Welcome to Latte Lane — where every cup tells a story. From
+                    ethically sourced beans to expertly crafted blends, we bring
+                    you coffee that feels like home. Whether you're a coffee
+                    enthusiast or just looking for a little comfort, there's
+                    something here for you. Discover your perfect cup and make
+                    every moment a little more special.
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="button button-light" href="#coffee">Order Now</a>
+                    <a class="button button-outline" href="#coffee">View More</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong><img class="star-icon" src="assets/star.png" alt=""> 4.8</strong>
+                        <p>Average Rating</p>
+                    </div>
+                    <div class="stat-item">
+                        <strong>1000 +</strong>
+                        <p>Regulars</p>
+                    </div>
+                    <div class="stat-item">
+                        <strong>30 +</strong>
+                        <p>Coffee specialties</p>
+                    </div>
+                </div>
+            </div>
+
+            <a class="scroll-down" href="#about" aria-label="Scroll down">
+                <img src="assets/scroll-arrow.png" alt="">
+            </a>
+            <img class="hero-splash" src="assets/splash-small.png" alt="">
+        </section>
+
+        <!-- About section -->
+        <section class="about" id="about">
+            <div class="about-gallery">
+                <img class="about-image about-one" src="assets/about-latte.png" alt="Latte art coffee">
+                <img class="about-image about-two" src="assets/about-matcha.png" alt="Matcha latte">
+                <img class="about-image about-three" src="assets/about-black-coffee.png" alt="Black coffee">
+            </div>
+
+            <div class="about-copy">
+                <h2>About Us</h2>
+                <p>
+                    At Latte Lane, we believe coffee is more than a drink — it's a
+                    ritual, a pause, a moment of joy. Founded with a passion for
+                    quality and community, our coffee shop brings together
+                    ethically sourced beans, skilled baristas, and a welcoming
+                    atmosphere. Every cup is brewed with care and served with a
+                    smile, because we know that the little things make the biggest
+                    difference. Join us for your perfect cup — we're here to make
+                    your day a little brighter.
+                </p>
+            </div>
+
+            <img class="about-splash" src="assets/splash-coffee-wave.png" alt="">
+        </section>
+
+        <!-- Coffee product cards -->
+        <section class="products-section" id="coffee">
+            <div class="section-heading">
+                <h2>Popular Taste</h2>
+                <div class="heading-line"></div>
+                <nav class="categories">
+                    <a class="selected" href="#coffee">All</a>
+                    <a href="#coffee">Milkshakes</a>
+                    <a href="#desserts">Cakes  Slices</a>
+                    <a href="#coffee">Iced Drinks</a>
+                </nav>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/product-1.png" alt="Classic Latte">
+                    </div>
+                    <div class="product-rating">4.8 <img src="assets/star.png" alt=""></div>
+                    <div class="product-favorite">♥</div>
+                    <h3>Classic Latte</h3>
+                    <p class="product-description">Smooth espresso with steamed milk.</p>
+                    <div class="product-bottom">
+                        <strong>Rs. 350.00</strong>
+                        <a href="#footer">Buy Now</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/product-2.png" alt="Caramel Macchiato">
+                    </div>
+                    <div class="product-rating">4.8 <img src="assets/star.png" alt=""></div>
+                    <div class="product-favorite">♥</div>
+                    <h3>Caramel Macchiato</h3>
+                    <p class="product-description">Sweet, bold, and comforting.</p>
+                    <div class="product-bottom">
+                        <strong>Rs. 350.00</strong>
+                        <a href="#footer">Buy Now</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/product-3.png" alt="Iced Caramel Macchiato">
+                    </div>
+                    <div class="product-rating">4.8 <img src="assets/star.png" alt=""></div>
+                    <div class="product-favorite">♥</div>
+                    <h3>Caramel Macchiato</h3>
+                    <p class="product-description">Sweet, bold, and comforting.</p>
+                    <div class="product-bottom">
+                        <strong>Rs. 350.00</strong>
+                        <a href="#footer">Buy Now</a>
+                    </div>
+                </article>
+            </div>
+
+            <a class="view-more" href="#coffee">View More →</a>
+        </section>
+
+        <!-- Dessert product cards -->
+        <section class="products-section dessert-section" id="desserts">
+            <div class="section-heading">
+                <h2>Popular Taste</h2>
+                <div class="heading-line"></div>
+                <nav class="categories">
+                    <a href="#coffee">All</a>
+                    <a href="#coffee">Milkshakes</a>
+                    <a class="selected" href="#desserts">Cakes & Slices</a>
+                    <a href="#coffee">Iced Drinks</a>
+                </nav>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/product-4.png" alt="Chocolate Fudge Cake">
+                    </div>
+                    <div class="product-rating">4.8 <img src="assets/star.png" alt=""></div>
+                    <div class="product-favorite">♥</div>
+                    <h3>Classic Chocolate Fudge Cake</h3>
+                    <p class="product-description">Rich, moist chocolate cake layered with silky fudge frosting.</p>
+                    <div class="product-bottom">
+                        <strong>Rs. 240.00</strong>
+                        <a href="#footer">Buy Now</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/product-5.png" alt="Vanilla Bean Layer Cake">
+                    </div>
+                    <div class="product-rating">4.8 <img src="assets/star.png" alt=""></div>
+                    <div class="product-favorite">♥</div>
+                    <h3>Vanilla Bean Layer Cake</h3>
+                    <p class="product-description">Soft vanilla sponge layered with real vanilla bean cream.</p>
+                    <div class="product-bottom">
+                        <strong>Rs. 250.00</strong>
+                        <a href="#footer">Buy Now</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/product-6.png" alt="Tiramisu Slice">
+                    </div>
+                    <div class="product-rating">4.5 <img src="assets/star.png" alt=""></div>
+                    <div class="product-favorite">♥</div>
+                    <h3>Tiramisu Slice</h3>
+                    <p class="product-description">Espresso-soaked layers with mascarpone and cocoa dusting.</p>
+                    <div class="product-bottom">
+                        <strong>Rs. 350.00</strong>
+                        <a href="#footer">Buy Now</a>
+                    </div>
+                </article>
+            </div>
+
+            <a class="view-more" href="#desserts">View More →</a>
+        </section>
+
+        <!-- Customer reviews -->
+        <section class="reviews" id="reviews">
+            <img class="review-splash" src="assets/splash-small.png" alt="">
+
+            <div class="review-heading">
+                <h2>Latte Lane</h2>
+                <p>Out Happy Customer</p>
+            </div>
+
+            <div class="review-grid">
+                <article class="review-card">
+                    <div class="review-person">
+                        <img src="assets/avatar-samantha.png" alt="Samantha R.">
+                        <h3>Samantha R.</h3>
+                        <p class="stars">
+                            <img src="assets/star.png" alt=""><img src="assets/star.png" alt=""><img src="assets/star.png" alt=""><img src="assets/star.png" alt=""><img src="assets/star.png" alt="">
+                        </p>
+                    </div>
+                    <p>
+                        Latte Lane is my daily escape. The coffee is always rich,
+                        smooth, and perfectly brewed. Their caramel macchiato is
+                        heaven in a cup!
+                    </p>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-person">
+                        <img src="assets/avatar-amira.png" alt="Amira K.">
+                        <h3>Amira K.</h3>
+                        <p class="stars">
+                            <img src="assets/star.png" alt=""><img src="assets/star.png" alt=""><img src="assets/star.png" alt=""><img src="assets/star.png" alt=""><img src="assets/star.png" alt="">
+                        </p>
+                    </div>
+                    <p>
+                        Best latte in town! The flavors are bold but balanced,
+                        and the presentation is always top-notch.
+                    </p>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-person">
+                        <img src="assets/avatar-leo.png" alt="Leo W.">
+                        <h3>Leo W.</h3>
+                        <p class="stars">
+                            <img src="assets/star.png" alt=""><img src="assets/star.png" alt=""><img src="assets/star.png" alt=""><img src="assets/star.png" alt=""><img src="assets/star.png" alt="">
+                        </p>
+                    </div>
+                    <p>
+                        Tried their seasonal pumpkin spice latte — and I'm
+                        obsessed! Definitely coming back for more.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer" id="footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a class="logo" href="#home">
+                        <img src="assets/logo.png" alt="Latte Lane">
+                    </a>
+                    <p>
+                        Latte Line Coffee Shop<br>
+                        No. 42, Flower Road, Colombo 07,<br>
+                        Western Province, Sri Lanka <br>
+                        📞 +94 77 123 4567 <br>
+                        📧 info@latteline.lk
+                    </p>
+                    <h3>Follow us</h3>
+                    <div class="social-links">
+                        <a href="#footer" aria-label="WhatsApp"><img src="assets/social-whatsapp.png" alt=""></a>
+                        <a href="#footer" aria-label="YouTube"><img src="assets/social-youtube.png" alt=""></a>
+                        <a href="#footer" aria-label="Instagram"><img src="assets/social-instagram.png" alt=""></a>
+                        <a href="#footer" aria-label="Facebook"><img src="assets/social-facebook.png" alt=""></a>
+                        <a href="#footer" aria-label="TikTok"><img src="assets/social-tiktok.png" alt=""></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3>SERVICES</h3>
+                    <a href="#coffee">Shop</a>
+                    <a href="#coffee">Menu</a>
+                    <a href="#coffee">Order</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>ABOUT US</h3>
+                    <a href="#about">Find location</a>
+                    <a href="#about">About us</a>
+                    <a href="#reviews">Our story</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>PRIVACY</h3>
+                    <a href="#footer">Terms of use</a>
+                    <a href="#footer">Privacy policy</a>
+                    <a href="#footer">Cookies</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">© 2025 LatteLane. All rights reserved.</div>
+            <div class="footer-lines"></div>
+        </footer>
+
+    </div>
+</body>
+</html>
